@@ -27,8 +27,8 @@ We value collaboration, open science, and thoughtful methodological development 
 <div class="section-title">./Recent</div>
 <ul class="bare">
   <li><span class="y">2026.11</span><span class="t">Tomás gave an invited talk, “Molecular trajectories in multi-omic spaces: a geometric framework for comparing disease progression”, at the IIBM Symposium 2026.</span><span class="v">talk</span></li>
-  <li><span class="y">2026.10</span><span class="t">Welcome to Paulina Massé and Emilia Magni, who joined the <a href="{{ '/team/' | relative_url }}">team</a> this year!</span><span class="v">team</span></li>
   <li><span class="y">2026.08</span><span class="t">Two undergraduate research (IPRE) projects on sex differences in Alzheimer's disease single-cell data wrapped up. Read the write-ups in the <a href="https://omnia-lab-uc.github.io/lab_wiki/projects/">lab wiki</a>.</span><span class="v">IPRE</span></li>
+  <li><span class="y">2026.07</span><span class="t">Welcome to Paulina Massé and Emilia Magni, who joined the <a href="{{ '/team/' | relative_url }}">team</a>!</span><span class="v">team</span></li>
   <li><span class="y">2026.04</span><span class="t">Our Fondecyt de Iniciación project, “Multi-Omics Trajectory Comparison in Molecular Latent Spaces”, has started. See our <a href="{{ '/research/' | relative_url }}">research</a>.</span><span class="v">ANID</span></li>
   <li><span class="y">2026.01</span><span class="t">We've been awarded ANID's Fondecyt Iniciacion 2026 grant! We are looking for motivated students to join our team. See <a href="{{ '/positions/' | relative_url }}">open positions</a>.</span><span class="v">join</span></li>
   <li><span class="y">2025.11</span><span class="t">Tomás gave a talk, “Sex, Scale, and Beyond the Genome: Rethinking Variation in the Multiscale Human”, at the CIFAR MacMillan Multiscale Human Meeting in Codegua, Chile.</span><span class="v">talk</span></li>
