@@ -22,6 +22,9 @@ slug: team
 
 <div class="section-title">./Alumni</div>
 <div class="row"><div class="key">IPRE Student</div><div class="val body person"><span class="avatar initials" aria-hidden="true">CH</span><div><strong class="name">Cristóbal Herrera</strong><span class="role">Undergraduate research (IPRE), Winter 2026. Project: <a href="https://omnia-lab-uc.github.io/lab_wiki/projects/microglia-trajectory-sex-dlpfc.html">sex differences along a microglia trajectory in DLPFC</a>.</span></div></div></div>
+<div class="row"><div class="key">Research Assistant</div><div class="val body person"><span class="avatar initials" aria-hidden="true">AC</span><div><strong class="name">Antonnia Campusano</strong><span class="role">Medicine, Pontificia Universidad Católica de Chile. First semester 2025. Project: sex differences in the molecular mechanisms of Alzheimer's disease through multi-omics integration.</span></div></div></div>
+<div class="row"><div class="key">Research Assistant</div><div class="val body person"><span class="avatar initials" aria-hidden="true">IC</span><div><strong class="name">Ignacio Carrasco</strong><span class="role">Medicine, Pontificia Universidad Católica de Chile. First semester 2025. Project: sex differences in the molecular mechanisms of Alzheimer's disease through multi-omics integration.</span></div></div></div>
+<div class="row"><div class="key">IPRE Student</div><div class="val body person"><span class="avatar initials" aria-hidden="true">GM</span><div><strong class="name">Gabriela Martínez</strong><span class="role">Undergraduate research (IPRE), Summer 2025. Project: sex differences in the molecular mechanisms of Alzheimer's disease through multi-omics integration.</span></div></div></div>
 
 <div class="section-title">./Collaborators</div>
 
