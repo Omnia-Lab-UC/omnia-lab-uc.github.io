@@ -21,8 +21,7 @@ slug: team
 *We are growing!* If you are a student at UC interested in computational biology, multi-omics, or biomedical informatics, please check our [open positions]({{ '/positions/' | relative_url }}).
 
 <div class="section-title">./Alumni</div>
-
-*Coming soon.*
+<div class="row"><div class="key">IPRE Student</div><div class="val body person"><span class="avatar initials" aria-hidden="true">CH</span><div><strong class="name">Cristóbal Herrera</strong><span class="role">Undergraduate research (IPRE), Winter 2026. Project: <a href="https://omnia-lab-uc.github.io/lab_wiki/projects/microglia-trajectory-sex-dlpfc.html">sex differences along a microglia trajectory in DLPFC</a>.</span></div></div></div>
 
 <div class="section-title">./Collaborators</div>
 
