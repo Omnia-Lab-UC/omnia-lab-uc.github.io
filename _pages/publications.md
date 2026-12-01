@@ -11,11 +11,12 @@ slug: publications
   <h1 class="h1-display"><em>Publications.</em></h1>
 </div>
 
-For a full list of publications and citations, please visit [Google Scholar](https://scholar.google.com/).
+For a full list of publications and citations, please visit [Google Scholar](https://scholar.google.com/citations?user=7SrImL4AAAAJ&hl=en) or [ORCID](https://orcid.org/0000-0002-6410-0524).
 
 <div class="section-title">./2025</div>
 <ul class="bare">
-  <li><span class="y">2025.001</span><span class="t"><strong>González Zarzar, T.</strong>, &amp; Silva Gallardo, C. (2025). Care and Solidarity as Praxis in Chile's Sacrifice Zones.</span><span class="v"><a href="https://doi.org/10.3138/ijfab-2025-0004">IJFAB</a></span></li>
+  <li><span class="y">2025.001</span><span class="t">Palmiero, N. E., <strong>González Zarzar, T.</strong>, Passero, K., Zhou, J., Crawford, D. C., &amp; Hall, M. A. (2025). Phenomic environment-wide association study (PheEWAS) models complexity in the exposome.</span><span class="v"><a href="https://doi.org/10.1101/2025.06.13.25329592">medRxiv</a></span></li>
+  <li><span class="y">2025.002</span><span class="t"><strong>González Zarzar, T.</strong>, &amp; Silva Gallardo, C. (2025). Care and Solidarity as Praxis in Chile's Sacrifice Zones.</span><span class="v"><a href="https://doi.org/10.3138/ijfab-2025-0004">IJFAB</a></span></li>
 </ul>
 
 <div class="section-title">./2024</div>
