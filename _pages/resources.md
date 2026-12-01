@@ -32,3 +32,7 @@ slug: resources
 <div class="section-title">./Computing</div>
 
 <div class="row"><div class="key">computing</div><div class="val body">Information about our local clusters and computing resources for lab members is in the <a href="https://omnia-lab-uc.github.io/lab_wiki/computing/">computing section</a> of the lab wiki.</div></div>
+
+<div class="section-title">./Acknowledgements</div>
+
+<div class="row"><div class="key">chat</div><div class="val sponsor"><a class="sponsor-logo" href="https://zulip.com/"><img src="{{ '/public/img/zulip-icon-circle.svg' | relative_url }}" alt="Zulip logo" width="56" height="56"></a><span class="body">Our lab chat is hosted on <a href="https://zulip.com/">Zulip</a>, which sponsors us with free Zulip Cloud Standard hosting. Zulip is an organized team chat app designed for efficient communication.</span></div></div>

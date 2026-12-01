@@ -249,6 +249,25 @@ a:hover {
   color: var(--ink-3);
 }
 
+.row .val.sponsor {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.row .val.sponsor .sponsor-logo {
+  flex: none;
+  border-bottom: 0;
+  line-height: 0;
+}
+
+.row .val.sponsor .body {
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.65;
+  color: var(--ink-2);
+}
+
 .section-title {
   font-size: 12px;
   color: var(--ink-3);
@@ -448,7 +467,8 @@ p a,
     text-align: left;
   }
 
-  .row .val.person {
+  .row .val.person,
+  .row .val.sponsor {
     align-items: flex-start;
     gap: 16px;
   }
